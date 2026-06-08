@@ -1,5 +1,5 @@
 # Guia moderno de automação e habilidades de dados em Python 2026 🚀
-## Desafio de Projeto - Caderno Temático no NotebookLM (Plataforma DIO)
+## Desafio de Projeto - Caderno Temático no NotebookLM 
 
 ---
 
@@ -21,7 +21,7 @@ O ecossistema de estudo foi alimentado no NotebookLM com **15 fontes selecionada
 
 ---
 
-## 🧠 Engenharia de Prompts e "Cicatrizes" (Solução de problemas)
+## 🧠 Engenharia de Prompts e "Cicatrizes" - Solução de problemas
 
 O mercado valoriza quem sabe extrair o melhor da Inteligência Artificial. Durante a construção deste guia, o foco foi refinar os comandos para sair de respostas genéricas e ajudar tutoriais profundos, "passo a passo" e "clique a clique".
 
@@ -39,7 +39,7 @@ O mercado valoriza quem sabe extrair o melhor da Inteligência Artificial. Duran
 
 ---
 
-## 📖 Miniguia de Estudo (Entrega Final)
+## 📖 Miniguia de Estudo - Entrega Final
 
 ### 1. Resumo Estruturado do Assounto
 * **A Trilha do Iniciante:** Em 2026, a validação de conhecimento passa por grandes corretores (Google/IBM), mas o diferencial real de contração está na construção de **portfólios práticos** que demonstra uma lógica aplicada.
